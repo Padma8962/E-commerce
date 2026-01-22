@@ -1,0 +1,18 @@
+# ===== Node =====
+**/node_modules/
+**/dist/
+**/build/
+.env
+.env.*
+
+# ===== Java / Maven =====
+**/target/
+**/.mvn/
+
+# ===== IDE =====
+**/.idea/
+**/.vscode/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
